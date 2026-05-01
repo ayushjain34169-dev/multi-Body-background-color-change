@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> colo chane </h1>
+    <button id="s">spiouy</button>
+    <button id="c">c;kjou</button>
+    
+</body>
+<script>
+    const say=function(){
+
+        const hex="0123456789ABCDEF";
+        let color='#'
+        for(let i=0;i<6;i++){
+            color+=hex[Math.floor(Math.random()*16)]
+
+
+    
+        }
+         return color;
+    }
+   let x
+  //console.log(say())
+  const s=function(){
+    if(!x){
+     x= setInterval(u,1000)
+    }
+     function u(){
+   document.body.style.backgroundColor=say()
+    }
+  //x= setInterval(u,1000)
+  }
+  const c=function(){
+    clearInterval(x)
+    x=null
+  }
+  document.querySelector('#s').addEventListener('click',s)
+  document.querySelector('#c').addEventListener('click',c)
+
+
+
+   
+    /*45 T R  V t r v F f G g B b*/
+</script>
+</html>
